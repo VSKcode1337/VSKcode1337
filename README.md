@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @VSKcode1337
+- 👋 Hi, I’m @vskcode
 - 👀 I’m interested in ... Penetration Tester 
 - 🌱 I’m currently learning ... Cyber Security 
 - 💞️ I’m looking to collaborate on ... Hacking/PenTesting 
